@@ -1,0 +1,44 @@
+# sent_id = direct
+# sent_num = 1
+# text = I consider him handsome.
+# sent = I consider him handsome
+(Clause
+    :Subj (NP :Head (Nom :Head (N_pro :t "I")))
+    :Head (VP
+        :Head (V :t "consider" :xpos "VBP")
+        :Obj (NP :Head (Nom :Head (N_pro :t "him" :l "he")))
+        :PredComp (AdjP :Head (Adj :t "handsome" :p "."))))
+
+# sent_id = catenative
+# sent_num = 2
+# text = I consider him to be handsome.
+# sent = I consider him to be handsome
+(Clause
+    :Subj (NP :Head (Nom :Head (N_pro :t "I")))
+    :Head (VP
+        :Head (V :t "consider" :xpos "VBP")
+        :Obj (NP :Head (Nom :Head (N_pro :t "him" :l "he")))
+        :Comp (Clause
+            :Head (VP
+                :Marker (Sdr :t "to")
+                :Head (VP
+                    :Head (V_aux :t "be" :xpos "VB")
+                    :PredComp (AdjP :Head (Adj :t "handsome" :p ".")))))))
+
+# sent_id = passive
+# sent_num = 3
+# text = It was touched on by the analysis.
+# sent = it was touched on by the analysis
+(Clause
+    :Subj (NP :Head (Nom :Head (N_pro :t "it")))
+    :Head (VP
+        :Head (V_aux :t "was" :l "be" :xpos "VBD")
+        :Comp (Clause
+            :Head (VP
+                :Head (V :t "touched" :l "touch" :xpos "VBN")
+                :Comp (PP_strand :Head (P :t "on"))
+                :Comp (PP
+                    :Head (P :t "by")
+                    :Obj (NP
+                        :Det (DP :Head (D :t "the"))
+                        :Head (Nom :Head (N :t "analysis" :p "."))))))))

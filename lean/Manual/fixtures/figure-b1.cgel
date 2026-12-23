@@ -1,0 +1,32 @@
+# sent_id = Tree IsThatWhatYouCall-0
+# sent_num = 4
+# text = Is that what you call WH-movement?
+# sent = is that -- what you call -- WH-movement
+(Clause
+      :Prenucleus (x / VP
+          :Head (V_aux :t "is" :l "be" :xpos "VBZ"))
+      :Head (Clause
+          :Subj (NP
+              :Head (Nom
+                   :Det-Head (DP
+                        :Head (D :t "that"))))
+          :Head (VP
+              :Head (x / GAP)
+              :PredComp (NP
+                   :Head (Nom
+                        :Mod (Clause_rel
+                             :Head-Prenucleus (y / NP
+                                  :Head (Nom
+                                       :Head (N_pro :t "what")))
+                             :Head (Clause_rel
+                                  :Subj (NP
+                                       :Head (Nom
+                                            :Head (N_pro :t "you")))
+                                  :Head (VP
+                                       :Head (V :t "call" :xpos "VBP")
+                                       :Obj_dir (y / GAP)
+                                       :Obj_ind (NP
+                                            :Head (Nom
+                                                :Head (N :t "WH-movement"
+                                                      :subt "WH" :subt "-"
+                                                      :subt "movement" :p "?")))))))))))
