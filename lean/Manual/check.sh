@@ -5,7 +5,7 @@ out=$(mktemp -d)
 trap 'rm -rf "$out"' EXIT
 mkdir -p "$out/Manual"
 export LEAN_PATH="$out"
-for unit in Manual/Core Manual/Nonce Manual/Format Manual/Lexicon Manual/NumeralLaws Manual/Links Manual/Constructions Manual/Gaps Manual/Coordination Manual/Misc Manual/Graph Manual/Taxonomy Manual/CoordContext Manual/Dependency Manual/Attachment Manual/Branching Manual/Sharing Manual/Lexical Manual/Orthography Manual/Packaging Manual/Ellipsis Manual/Projection Manual/Surface Manual/Document Manual/Readings Manual/Conformance Manual/FileAudit Manual/Source; do
+for unit in Manual/Core Manual/Nonce Manual/Format Manual/Lexicon Manual/NumeralLaws Manual/Links Manual/Constructions Manual/Gaps Manual/Coordination Manual/Misc Manual/Graph Manual/Taxonomy Manual/CoordContext Manual/Dependency Manual/Attachment Manual/Branching Manual/Sharing Manual/Lexical Manual/Orthography Manual/Packaging Manual/Ellipsis Manual/Projection Manual/Surface Manual/Document Manual/Readings Manual/Conformance Manual/FileAudit Manual/Source Manual/Spine Manual/Unique Manual/Independence; do
   lean -DwarningAsError=true -o "$out/$unit.olean" "$unit.lean"
 done
 if [ "${1-}" = --audit ]; then

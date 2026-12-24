@@ -33,8 +33,15 @@ include review items. The raw audit leaves linguistic readings unassessed.
   that restored edges count towards branching limits. Under that assumption
   a shared modifier cannot join a Nom already containing a Head and a Mod.
   `Sharing.infer_iff` characterizes success as a unique valid assignment among
-  the candidates from [Graph](Manual/Graph.lean). It leaves open whether the
-  manual always determines such an assignment.
+  the candidates from [Graph](Manual/Graph.lean). [Spine.reconstruct](Manual/Unique.lean)
+  proves that every record passing `recordOK` has exactly one valid fusion
+  graph, even when an analyst supplied the links. This result depends on
+  counting restored edges towards the binary limit. It concerns a fixed
+  primary tree and makes no uniqueness claim about the analysis of a string.
+* **Independent checks.** [Independence](Manual/Independence.lean) gives
+  ten inputs, each failing exactly one of the ten blocks in `recordOK`.
+  Within the sharing block, validity already implies the depth check.
+  Some examples use `native_decide` and rely on the Lean compiler.
 * **Projection.** [CrossTests](Manual/CrossTests.lean) checks visible structure
   in 63 examples across chapters 3–5. Triangles stand for omitted interiors.
   Separate examples check the unary VP coordinates in Appendix A and reject
