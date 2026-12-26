@@ -1,0 +1,41 @@
+# text = There are friends I talked to about having dinner with on Friday.
+# sent = there are friends I talked to -- about having dinner with -- on Friday
+# note = Heard in conversation
+# date = 2026-12-15
+# tree_by = nschneid
+(Clause
+    :Subj (NP
+        :Head (Nom
+            :Head (N_pro :t "there")))
+    :Head (VP
+        :Head (V_aux :t "are" :l "be" :xpos "VBP")
+        :DisplacedSubj (NP
+            :Head (Nom
+                :Head (x / N :t "friends" :l "friend")
+                :Mod (Clause_rel
+                    :Subj (NP
+                        :Head (Nom
+                            :Head (N_pro :t "I")))
+                    :Head (VP
+                        :Head (VP
+                            :Head (V :t "talked" :l "talk" :xpos "VBD")
+                            :Comp (PP
+                                :Head (P :t "to")
+                                :Obj (x / GAP)))
+                        :Mod (PP
+                            :Head (P :t "about")
+                            :Comp (Clause
+                                :Head (VP
+                                    :Head (VP
+                                        :Head (V :t "having" :l "have" :xpos "VBG")
+                                        :Obj (NP
+                                            :Head (Nom
+                                                :Head (N :t "dinner")))
+                                        :Comp (PP
+                                            :Head (P :t "with")
+                                            :Obj (x / GAP :note "parasitic gap")))
+                                    :Mod (PP
+                                        :Head (P :t "on")
+                                        :Obj (NP
+                                            :Head (Nom
+                                                :Head (N :t "Friday")))))))))))))

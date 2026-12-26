@@ -1,7 +1,7 @@
 # CGELBank Index
 
 
-48  files
+49  files
 
 Below are:
   - Per-file sentence listing with ID and |lexical node, gap| counts
@@ -395,6 +395,10 @@ See also: [STATS.md](STATS.md)
 
 - [oakland](datasets/oneoff/pdf/oakland.pdf) |50, 3| So basically it turns out that the Oakland progressive political machine was funded with straw donations from a bar that was a front for a brothel/drug emporium that was owned by the same family that the city violated its own bidding laws to give a massive recycling contract
 
+## [oneoff/parasitic.cgel](datasets/oneoff/parasitic.cgel)
+
+- [parasitic](datasets/oneoff/pdf/parasitic.pdf) |12, 2| There are friends I talked to about having dinner with on Friday.
+
 ## [oneoff/ranger.cgel](datasets/oneoff/ranger.cgel)
 
 - [ranger](datasets/oneoff/pdf/ranger.pdf) |18, 3| An anti-poaching ranger sitting with and comforting one of the young gorillas he protects after its mother died
@@ -458,24 +462,24 @@ See also: [STATS.md](STATS.md)
 
 # Sentence Metadata Fields
 
-- `text` (299/299)
-- `sent` (299/299)
-- `sent_id` (263/299)
-- `sent_num` (257/299)
-- `alias` (100/299)
-- `tree_by` (79/299)
-- `source` (28/299)
-- `URL` (21/299)
-- `author` (21/299)
-- `note` (5/299) <small>[authority](datasets/oneoff/pdf/authority.pdf), [elton](datasets/oneoff/pdf/elton.pdf), [swingingbed](datasets/oneoff/pdf/swingingbed.pdf), [uniform](datasets/oneoff/pdf/uniform.pdf), [waistup](datasets/oneoff/pdf/waistup.pdf)</small>
-- `date` (4/299) <small>[bedtime](datasets/oneoff/pdf/bedtime.pdf), [oakland](datasets/oneoff/pdf/oakland.pdf), [ranger](datasets/oneoff/pdf/ranger.pdf), [witkoff](datasets/oneoff/pdf/witkoff.pdf)</small>
-- `html` (2/299) <small>[mutantfleas](datasets/oneoff/pdf/mutantfleas.pdf), [vaporization](datasets/oneoff/pdf/vaporization.pdf)</small>
-- `tok` (1/299) <small>[atonement](datasets/oneoff/pdf/atonement.pdf)</small>
-- `secondary_source` (1/299) <small>[atonement](datasets/oneoff/pdf/atonement.pdf)</small>
-- `timecode` (1/299) <small>[authority](datasets/oneoff/pdf/authority.pdf)</small>
-- `discussion` (1/299) <small>[handup](datasets/oneoff/pdf/handup.pdf) `newsgroup-groups.google.com_alt.animals_0084bdc731bfc8d8_ENG_20040905_212000-0127`</small>
-- `genre` (1/299) <small>[kamala](datasets/oneoff/pdf/kamala.pdf)</small>
-- `speaker` (1/299) <small>[studentdiscussion](datasets/oneoff/pdf/studentdiscussion.pdf)</small>
+- `text` (300/300)
+- `sent` (300/300)
+- `sent_id` (263/300)
+- `sent_num` (257/300)
+- `alias` (100/300)
+- `tree_by` (80/300)
+- `source` (28/300)
+- `URL` (21/300)
+- `author` (21/300)
+- `note` (6/300) <small>[authority](datasets/oneoff/pdf/authority.pdf), [elton](datasets/oneoff/pdf/elton.pdf), [parasitic](datasets/oneoff/pdf/parasitic.pdf), [swingingbed](datasets/oneoff/pdf/swingingbed.pdf), [uniform](datasets/oneoff/pdf/uniform.pdf), [waistup](datasets/oneoff/pdf/waistup.pdf)</small>
+- `date` (5/300) <small>[bedtime](datasets/oneoff/pdf/bedtime.pdf), [oakland](datasets/oneoff/pdf/oakland.pdf), [parasitic](datasets/oneoff/pdf/parasitic.pdf), [ranger](datasets/oneoff/pdf/ranger.pdf), [witkoff](datasets/oneoff/pdf/witkoff.pdf)</small>
+- `html` (2/300) <small>[mutantfleas](datasets/oneoff/pdf/mutantfleas.pdf), [vaporization](datasets/oneoff/pdf/vaporization.pdf)</small>
+- `tok` (1/300) <small>[atonement](datasets/oneoff/pdf/atonement.pdf)</small>
+- `secondary_source` (1/300) <small>[atonement](datasets/oneoff/pdf/atonement.pdf)</small>
+- `timecode` (1/300) <small>[authority](datasets/oneoff/pdf/authority.pdf)</small>
+- `discussion` (1/300) <small>[handup](datasets/oneoff/pdf/handup.pdf) `newsgroup-groups.google.com_alt.animals_0084bdc731bfc8d8_ENG_20040905_212000-0127`</small>
+- `genre` (1/300) <small>[kamala](datasets/oneoff/pdf/kamala.pdf)</small>
+- `speaker` (1/300) <small>[studentdiscussion](datasets/oneoff/pdf/studentdiscussion.pdf)</small>
 
 # Node Notes
 
@@ -535,6 +539,7 @@ See also: [STATS.md](STATS.md)
 - `DP` post-head 'each' meaning 'apiece': akin to post-head internal modifier 'one day more' (p. 445) <small>(`newsgroup-groups.google.com_hiddennook_e21e429b3ad58235_ENG_20050830_214700-0010`)</small>
 - `DP` predeterminer <small>(`Tree AllYourBase-0`)</small>
 - `DP` predeterminer <small>(`Tree AllYourTreeDiagrams-0`)</small>
+- `GAP` parasitic gap <small>([parasitic](datasets/oneoff/pdf/parasitic.pdf))</small>
 - `N` _2002(a)_  TODO: xpos <small>([usc-rule2002a](datasets/oneoff/pdf/usc-rule2002a.pdf))</small>
 - `N` _6-year-old_  p. 1660 says this construction produces compound adjectives that 'readily convert to nouns', though arguably '6 year' could be treated like an attributive Nom in a compound <small>(`Tree UpdatingAnApp-0`)</small>
 - `N` _Indians_  metalinguistic mention <small>([uniform](datasets/oneoff/pdf/uniform.pdf))</small>
@@ -583,7 +588,7 @@ See also: [STATS.md](STATS.md)
 
 # Infrequent Categories
 
-Of 299 trees, the following occurred in fewer than 5% (14):
+Of 300 trees, the following occurred in fewer than 5% (15):
 
 - `NP+AdjP` (1): <small>`reviews-101398-0005`</small>
 - `NP+Clause` (4): <small>[newlife](datasets/oneoff/pdf/newlife.pdf), `email-enronsent07_01-0061`, `reviews-101398-0005`, `weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0022`</small>
@@ -601,6 +606,7 @@ Of 299 trees, the following occurred in fewer than 5% (14):
 - `Obj_ind` (12): <small>[appetite](datasets/oneoff/pdf/appetite.pdf), [bakhmut](datasets/oneoff/pdf/bakhmut.pdf), [leisure](datasets/oneoff/pdf/leisure.pdf), [oakland](datasets/oneoff/pdf/oakland.pdf), `Tree IsThatWhatYouCall-0`, `Tree Krugman-0`, `Tree NowOutsideInZero-0`, `answers-20111108083754AAEw5Xc_ans-0011`, `answers-20111108104724AAuBUR7_ans-0095`, `newsgroup-groups.google.com_JokeEruption_df151b356f94881c_ENG_20050819_155700-0036`, `reviews-071278-0007`, `reviews-180886-0004`</small>
 - `Obj_dir` (12): <small>[appetite](datasets/oneoff/pdf/appetite.pdf), [bakhmut](datasets/oneoff/pdf/bakhmut.pdf), [leisure](datasets/oneoff/pdf/leisure.pdf), [oakland](datasets/oneoff/pdf/oakland.pdf), `Tree IsThatWhatYouCall-0`, `Tree Krugman-0`, `Tree NowOutsideInZero-0`, `answers-20111108083754AAEw5Xc_ans-0011`, `answers-20111108104724AAuBUR7_ans-0095`, `newsgroup-groups.google.com_JokeEruption_df151b356f94881c_ENG_20050819_155700-0036`, `reviews-071278-0007`, `reviews-180886-0004`</small>
 - `Vocative` (4): <small>`Tree IsThatAllYouGot-0`, `answers-20111106022931AAwpqXm_ans-0001`, `newsgroup-groups.google.com_magicworld_04c89d43ff4fd6ea_ENG_20050104_152000-0058`, `reviews-295288-0007`</small>
+- `Particle` (14): <small>[atonement](datasets/oneoff/pdf/atonement.pdf), [bedtime](datasets/oneoff/pdf/bedtime.pdf), [usc34-1](datasets/oneoff/pdf/usc34-1.pdf) `Title 34-1`, `Tree EveryNewYorker-0`, `Tree Here-sThePaper-0`, `Tree HowWellDoes-0`, `Tree KindaWantTo-0`, `Tree WasDiscoveringThatICould-0`, `answers-20111107164802AAq8nhF_ans-0007`, `answers-20111108091921AAaLK4e_ans-0070`, `answers-20111108105520AA73Axw_ans-0055`, `reviews-085009-0003`, `twitter-etc-trial-0002`, `weblog-blogspot.com_healingiraq_20040409053012_ENG_20040409_053012-0018`</small>
 - `Mod-Head` (8): <small>[bethebest](datasets/oneoff/pdf/bethebest.pdf), [handup](datasets/oneoff/pdf/handup.pdf) `newsgroup-groups.google.com_alt.animals_0084bdc731bfc8d8_ENG_20040905_212000-0127`, `answers-20111107155815AA6LXXJ_ans-0001`, `answers-20111108104957AAsMzvU_ans-0006`, `email-enronsent13_01-0092`, `email-enronsent29_02-0045`, `email-enronsent40_01-0006`, `reviews-022461-0002`</small>
 - `Obj+Mod` (4): <small>`Tree ShouldProbably-0`, `answers-20111108104724AAuBUR7_ans-0074`, `email-enronsent39_01-0018`, `reviews-247097-0005`</small>
 - `Compounding` (4): <small>[elton](datasets/oneoff/pdf/elton.pdf), `Tree WhyDoTheyCallIt-0`, `newsgroup-groups.google.com_alt.animals_434fe80fb3577e8e_ENG_20031011_200300-0039`, `reviews-397066-0002`</small>

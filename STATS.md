@@ -1,6 +1,6 @@
 # CGELBank Statistics
 
-Analyzing 48 files:
+Analyzing 49 files:
 
 - [datasets/twitter.cgel](datasets/twitter.cgel)
 - [datasets/ewt.cgel](datasets/ewt.cgel)
@@ -50,14 +50,15 @@ Analyzing 48 files:
 - [datasets/oneoff/usc-acreage.cgel](datasets/oneoff/usc-acreage.cgel)
 - [datasets/oneoff/bethebest.cgel](datasets/oneoff/bethebest.cgel)
 - [datasets/oneoff/swingingbed.cgel](datasets/oneoff/swingingbed.cgel)
+- [datasets/oneoff/parasitic.cgel](datasets/oneoff/parasitic.cgel)
 
 ## Overview
 
-- Trees: 299
-- Nodes: 14815
-- Lexical Nodes: 5361 (17.9/tree)
+- Trees: 300
+- Nodes: 14851
+- Lexical Nodes: 5373 (17.9/tree)
 - Lexical Insertions (nodes where surface string is empty due to typo): 5
-- Gaps: 229
+- Gaps: 231
 - Punctuation Tokens: 563
 - Avg Tree Depth: 12.7
 
@@ -66,12 +67,12 @@ Analyzing 48 files:
 
 | POS         |   count |
 |:------------|--------:|
-| N           |    1387 |
-| P           |     702 |
-| V           |     690 |
+| N           |    1390 |
+| P           |     706 |
+| V           |     692 |
 | D           |     609 |
-| N_pro       |     515 |
-| V_aux       |     441 |
+| N_pro       |     517 |
+| V_aux       |     442 |
 | Adj         |     353 |
 | Adv         |     265 |
 | Coordinator |     196 |
@@ -122,16 +123,16 @@ Analyzing 48 files:
 
 | category     |   count |
 |:-------------|--------:|
-| Nom          |    2186 |
-| NP           |    1779 |
-| VP           |    1559 |
-| Clause       |    1194 |
-| PP           |     717 |
+| Nom          |    2191 |
+| NP           |    1784 |
+| VP           |    1564 |
+| Clause       |    1196 |
+| PP           |     721 |
 | DP           |     607 |
 | AdjP         |     400 |
 | AdvP         |     271 |
-| GAP          |     229 |
-| Clause_rel   |     216 |
+| GAP          |     231 |
+| Clause_rel   |     217 |
 | Coordination |     191 |
 | N@flat       |      60 |
 | PP_strand    |      10 |
@@ -147,15 +148,15 @@ Analyzing 48 files:
 
 | function          |   count |
 |:------------------|--------:|
-| Head              |    8836 |
-| Mod               |    1217 |
-| Comp              |     848 |
-| Obj               |     795 |
+| Head              |    8858 |
+| Mod               |    1220 |
+| Comp              |     851 |
+| Obj               |     799 |
 | Det               |     600 |
-| Subj              |     579 |
+| Subj              |     581 |
 | Coordinate        |     396 |
 | Marker            |     389 |
-| (root)            |     299 |
+| (root)            |     300 |
 | PredComp          |     192 |
 | Supplement        |     171 |
 | Flat              |     133 |
@@ -163,8 +164,8 @@ Analyzing 48 files:
 | Det-Head          |      90 |
 | Postnucleus       |      28 |
 | Head-Prenucleus   |      19 |
+| DisplacedSubj     |      17 |
 | Comp_ind          |      17 |
-| DisplacedSubj     |      16 |
 | Particle          |      15 |
 | Obj_dir           |      13 |
 | Obj_ind           |      13 |
@@ -181,7 +182,7 @@ Analyzing 48 files:
 
 | valency                                           |   count |
 |:--------------------------------------------------|--------:|
-| (VP :Head V :Obj NP :Comp PP)                     |      25 |
+| (VP :Head V :Obj NP :Comp PP)                     |      26 |
 | (VP :Head V :Obj NP :Comp Clause)                 |      21 |
 | (VP :Head V :Obj_ind NP :Obj_dir NP)              |      10 |
 | (VP :Head V :Comp PP :Comp PP)                    |       7 |
@@ -223,14 +224,14 @@ Analyzing 48 files:
 
 |                   |   Nom |   NP |   VP |   Clause |   PP |   DP |   AdjP |   AdvP |   GAP |   Clause_rel |   Coordination |   PP_strand |   IntP |
 |:------------------|------:|-----:|-----:|---------:|-----:|-----:|-------:|-------:|------:|-------------:|---------------:|------------:|-------:|
-| Head              |  1917 |   74 | 1468 |      241 |   24 |    1 |     43 |      4 |    33 |           93 |             56 |             |        |
-| Mod               |   219 |   26 |   22 |       39 |  282 |   28 |    218 |    231 |    35 |           97 |             20 |             |        |
-| Comp              |       |    3 |      |      499 |  297 |      |      4 |      1 |    21 |              |             12 |          10 |        |
-| Obj               |       |  703 |      |          |      |      |        |        |    61 |              |             31 |             |        |
+| Head              |  1922 |   74 | 1473 |      241 |   24 |    1 |     43 |      4 |    33 |           93 |             56 |             |        |
+| Mod               |   219 |   26 |   22 |       39 |  284 |   28 |    218 |    231 |    35 |           98 |             20 |             |        |
+| Comp              |       |    3 |      |      500 |  299 |      |      4 |      1 |    21 |              |             12 |          10 |        |
+| Obj               |       |  705 |      |          |      |      |        |        |    63 |              |             31 |             |        |
 | Det               |       |  110 |      |          |    4 |  486 |        |        |       |              |                |             |        |
-| Subj              |       |  512 |      |        4 |    1 |      |        |        |    57 |              |              5 |             |        |
+| Subj              |       |  514 |      |        4 |    1 |      |        |        |    57 |              |              5 |             |        |
 | Coordinate        |    48 |  101 |   61 |      116 |    4 |    2 |     39 |      6 |       |            3 |              4 |             |        |
-| (root)            |     1 |   22 |    1 |      230 |      |      |      2 |        |       |              |             43 |             |        |
+| (root)            |     1 |   22 |    1 |      231 |      |      |      2 |        |       |              |             43 |             |        |
 | PredComp          |       |   66 |      |        9 |   13 |      |     75 |        |    20 |              |              9 |             |        |
 | Supplement        |       |   46 |    2 |       25 |   47 |      |      1 |     17 |       |           19 |              4 |             |      9 |
 | Det-Head          |       |    2 |      |          |      |   88 |        |        |       |              |                |             |        |
@@ -238,7 +239,7 @@ Analyzing 48 files:
 | Postnucleus       |     1 |   12 |      |        5 |    5 |      |        |        |       |            4 |              1 |             |        |
 | Head-Prenucleus   |       |   15 |      |          |    1 |      |      1 |      2 |       |              |                |             |        |
 | Comp_ind          |       |      |      |       10 |    7 |      |        |        |       |              |                |             |        |
-| DisplacedSubj     |       |   15 |      |          |      |      |        |        |       |              |              1 |             |        |
+| DisplacedSubj     |       |   16 |      |          |      |      |        |        |       |              |              1 |             |        |
 | Particle          |       |      |      |          |   15 |      |        |        |       |              |                |             |        |
 | Obj_dir           |       |   12 |      |          |      |      |        |        |     1 |              |                |             |        |
 | Obj_ind           |       |   12 |      |          |      |      |        |        |     1 |              |                |             |        |
@@ -255,12 +256,12 @@ Analyzing 48 files:
 
 |                   |   VP |   Nom |   NP |   Clause |   PP |   DP |   AdjP |   Clause_rel |   Coordination |   AdvP |   N |   PP_strand |   IntP |   D |
 |:------------------|-----:|------:|-----:|---------:|-----:|-----:|-------:|-------------:|---------------:|-------:|----:|------------:|-------:|----:|
-| Head              | 1558 |  2066 | 1779 |     1194 |  716 |  607 |    399 |          216 |              3 |    269 |     |          10 |      9 |     |
-| Mod               |  308 |   685 |   33 |       55 |   24 |   11 |     69 |            2 |                |     21 |     |             |        |     |
-| Comp              |  578 |   112 |      |        1 |  122 |    1 |     31 |              |                |        |     |             |        |     |
-| Obj               |  299 |       |      |          |  476 |      |      1 |              |                |        |     |           9 |        |     |
+| Head              | 1563 |  2071 | 1784 |     1196 |  720 |  607 |    399 |          217 |              3 |    269 |     |          10 |      9 |     |
+| Mod               |  310 |   686 |   33 |       55 |   24 |   11 |     69 |            2 |                |     21 |     |             |        |     |
+| Comp              |  580 |   112 |      |        1 |  123 |    1 |     31 |              |                |        |     |             |        |     |
+| Obj               |  300 |       |      |          |  479 |      |      1 |              |                |        |     |           9 |        |     |
 | Det               |      |       |  599 |          |      |      |        |            1 |                |        |     |             |        |     |
-| Subj              |      |       |      |      464 |      |      |        |          112 |                |        |     |             |        |     |
+| Subj              |      |       |      |      465 |      |      |        |          113 |                |        |     |             |        |     |
 | Coordinate        |      |       |      |          |      |      |        |              |            396 |        |     |             |        |     |
 | Marker            |  142 |    21 |   43 |      118 |    3 |    1 |     17 |           30 |              3 |      4 |     |             |        |     |
 | PredComp          |  181 |       |      |          |    9 |      |        |              |                |        |     |             |        |     |
@@ -271,7 +272,7 @@ Analyzing 48 files:
 | Postnucleus       |    6 |     2 |    1 |       17 |      |      |      1 |            1 |                |        |     |             |        |     |
 | Head-Prenucleus   |      |       |      |          |      |      |        |           19 |                |        |     |             |        |     |
 | Comp_ind          |      |     7 |    1 |        1 |      |      |      7 |              |                |      1 |     |             |        |     |
-| DisplacedSubj     |   16 |       |      |          |      |      |        |              |                |        |     |             |        |     |
+| DisplacedSubj     |   17 |       |      |          |      |      |        |              |                |        |     |             |        |     |
 | Particle          |   15 |       |      |          |      |      |        |              |                |        |     |             |        |     |
 | Obj_dir           |   13 |       |      |          |      |      |        |              |                |        |     |             |        |     |
 | Obj_ind           |   13 |       |      |          |      |      |        |              |                |        |     |             |        |     |
