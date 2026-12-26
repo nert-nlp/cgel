@@ -854,6 +854,10 @@ class Tree:
                         assert ch.constituent=='V' and c_d in {('VP','Head')},self.draw_rec(p,0)
                     elif ch.constituent=='V_aux':
                         assert ch.constituent=='V_aux' and c_d in {('VP','Head'), ('Clause','Prenucleus')},self.draw_rec(p,0)
+                        if c_d==('VP','Head') and par.deprel=='Prenucleus':
+                            siblingfxns = [self.tokens[x].deprel for x in self.children[p] if not self.tokens[x].isSupp]
+                            if len(siblingfxns)==1:
+                                eprint(f'Extra VP layer above V_aux in subject-auxiliary inversion? "{ch.text}" in sentence {self.sentid}')
                     elif ch.constituent=='D':
                         assert ch.constituent=='D' and c_d in {('DP','Head'), ('D','Flat')},self.draw_rec(p,0)
                     elif ch.constituent=='DP':
